@@ -36,7 +36,7 @@ https://docs.ultralytics.com/datasets/detect/construction-ppe/
 Dataset license: CC BY 4.0
 
 ## Training Configuration
-
+ 
 | Parameter | Value |
 |---|---|
 | Model | YOLO11n |
